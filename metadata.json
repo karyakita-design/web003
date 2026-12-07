@@ -1,0 +1,8 @@
+{
+  "name": "NŌMA Garden",
+  "description": "A contemporary botanical outdoor café sanctuary where organic architecture, lush tropical gardens, and thoughtful cuisine meet unhurried moments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
